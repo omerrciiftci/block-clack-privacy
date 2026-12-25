@@ -1,58 +1,48 @@
-# Gizlilik Politikası / Privacy Policy — Neon Ricochet (ROST GAMES)
+# Gizlilik Politikası / Privacy Policy — ROST GAMES
 
-**Son Güncelleme / Last Updated:** 24.12.2026  
+**Son Güncelleme / Last Updated:** 26.12.2026  
 **Geliştirici / Developer:** ROST GAMES  
-**Uygulama / Application:** Neon Ricochet: Boom (`com.rostgames.neonricochet`)  
-**İletişim / Contact:** *[destek@rostgames.com — kendi e-posta adresinle değiştir]*
+**Kapsam / Scope:** Block Clack (`com.rostgames.neonricochet`), HyperDash (`com.rostgames.hyperdash`) ve ROST GAMES tarafından yayınlanan tüm mobil oyunlar.  
+**İletişim / Contact:** ltfstudioinfo@gmail.com
 
 ---
 
-## Türkçe (TR)
+## Türkçe
 
-ROST GAMES olarak kullanıcılarımızın gizliliğine önem veriyoruz. Bu gizlilik politikası, **Neon Ricochet** mobil oyununu kullandığınızda hangi verilerin nasıl işlendiğini açıklar.
+ROST GAMES olarak kullanıcılarımızın gizliliğine önem veriyoruz. Bu gizlilik politikası, mobil oyunlarımızı kullandığınızda verilerinizin nasıl işlendiğini açıklar.
 
-### 1. Yerel Olarak Saklanan Veriler
-Oyun deneyiminizi korumak amacıyla aşağıdaki veriler **yalnızca cihazınızda** saklanır ve sunucularımıza gönderilmez:
-- En yüksek skorunuz (`bestScore`)
-- Kaldığınız yerden devam edebilmeniz için aktif oyun kaydınız (dalga, skor, blok düzeni, top sayısı)
-- Oyun ayarlarınız (ses, titreşim, ekran sarsıntısı, hız tercihi)
+### 1. Toplanan Veriler
+Oyunlarımız ad, e-posta, konum, rehber, fotoğraf veya cihaz kimliği gibi hiçbir kişisel ya da hassas kullanıcı verisini toplamaz, sunuculara göndermez veya üçüncü taraflarla paylaşmaz.
 
-### 2. Üçüncü Taraf Hizmetler ve Reklamlar (Google AdMob)
-Neon Ricochet ücretsiz bir oyundur ve reklam göstermek için **Google AdMob** hizmetini kullanabilir. Google AdMob, reklam gösterimi, sıklık sınırlama ve performans ölçümü için cihaz tanımlayıcılarını (ör. Android Reklam Kimliği / AD_ID) ve genel cihaz/etkileşim verilerini kendi gizlilik politikasına uygun olarak işleyebilir:
-- Google Gizlilik Politikası: https://policies.google.com/privacy
-- Google Reklam Teknolojileri: https://policies.google.com/technologies/ads
+### 2. Yerel Depolama
+Oyun ilerlemeniz, en yüksek skorlarınız ve ses/titreşim gibi ayar tercihleriniz yalnızca cihazınızın yerel hafızasında saklanır. Uygulamayı sildiğinizde bu veriler cihazınızdan kaldırılır.
 
-### 3. Çocukların Gizliliği
-Oyunumuz 13 yaş altındaki çocuklardan bilerek kişisel veri toplamaz.
+### 3. Üçüncü Taraf Hizmetler
+Oyunlarımız çevrimdışı çalışacak şekilde tasarlanmıştır; kullanıcı takibi yapan reklam ağı veya analitik araçları içermez.
 
-### 4. Veri Silme
-Oyun içindeki **Ayarlar > Rekoru Sıfırla** seçeneğiyle skorunuzu sıfırlayabilir veya uygulamayı cihazınızdan kaldırarak tüm yerel oyun verilerini tamamen silebilirsiniz.
+### 4. Çocukların Gizliliği
+13 yaş altındaki çocuklardan bilerek hiçbir kişisel bilgi toplanmaz.
 
 ### 5. İletişim
-Gizlilik politikası ile ilgili sorularınız için bizimle iletişime geçebilirsiniz: *[destek@rostgames.com]*
+Gizlilik politikasıyla ilgili sorularınız için **ltfstudioinfo@gmail.com** adresinden bizimle iletişime geçebilirsiniz.
 
 ---
 
-## English (EN)
+## English
 
-ROST GAMES respects your privacy. This Privacy Policy explains how **Neon Ricochet** handles data when you play the game.
+At ROST GAMES, we respect your privacy. This policy explains how information is handled when you play our mobile games.
 
-### 1. Data Stored Locally
-To provide a seamless experience, the following data is stored **strictly on your device** and is never transmitted to ROST GAMES servers:
-- Your high score
-- Auto-saved active game progress (wave, score, board layout, ball count) so you can resume where you left off
-- Game preferences (sound effects, haptics, screen shake, default speed)
+### 1. Data Collection
+Our games do not collect, transmit, store on external servers, or share any personal or sensitive user data (such as name, email, location, contacts, photos, or device identifiers).
 
-### 2. Third-Party Services & Advertising (Google AdMob)
-Neon Ricochet is free to play and may display ads powered by **Google AdMob**. Google AdMob may collect and process device identifiers (such as the Android Advertising ID / AD_ID) and ad interaction diagnostics in accordance with Google's policies:
-- Google Privacy Policy: https://policies.google.com/privacy
-- How Google uses information from apps: https://policies.google.com/technologies/partner-sites
+### 2. Local Storage
+Game progress, high scores, and preferences (such as audio and haptic settings) are stored strictly locally on your device. Uninstalling the app removes this data.
 
-### 3. Children's Privacy
-We do not knowingly collect personally identifiable information from children under 13.
+### 3. Third-Party Services
+Our games operate offline and do not integrate tracking SDKs, analytics, or third-party advertising networks.
 
-### 4. Data Deletion
-You can reset your high score from **Settings** or uninstall the app at any time to permanently erase all locally stored game data.
+### 4. Children's Privacy
+We do not knowingly collect any personal information from children under the age of 13.
 
 ### 5. Contact
-If you have any questions regarding this Privacy Policy, contact us at: *[destek@rostgames.com]*
+If you have any questions about this policy, please contact us at **ltfstudioinfo@gmail.com**.
